@@ -1,0 +1,9 @@
+.typeWrapper{
+    text-transform: capitalize;
+    background-color: #b3afaf;
+    border-radius: 15px;
+    padding:10px;
+    margin:6px;
+    width:fit-content
+
+}

@@ -1,0 +1,22 @@
+.card{
+    display:flex;
+    flex-direction: column;
+    height:fit-content;
+    width:fit-content;
+    border:2px solid black;
+    padding:75px;
+    border-radius: 25px;
+    background-color: seashell;
+}
+
+
+
+.poke-details-name{
+    text-transform: capitalize;
+    font-size:xx-large;
+    letter-spacing: 3px;
+}
+
+.poke-details-types{
+    display:flex;
+}
